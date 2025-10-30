@@ -1,0 +1,5 @@
+# Q16: Check Armstrong number (for integer)
+n = int(input('Number: '))
+s = sum(int(d)**len(str(n)) for d in str(n))
+print(n, 'is Armstrong' if s==n else 'is not Armstrong')
+print("This program is written and executed by Ankit, ERP: 007")
